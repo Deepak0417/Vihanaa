@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Vihanaa ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            color: white;
+        }
+
+        .container {
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        .heart {
+            font-size: 80px;
+            animation: pulse 1.5s infinite;
+            margin: 20px 0;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        button {
+            background: white;
+            color: #ff4b7d;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1rem;
+            border-radius: 30px;
+            cursor: pointer;
+            margin-top: 25px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ff4b7d;
+            color: white;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Happy Valentine’s Day 💝</h1>
+    <h2>My Dear Vihanaa</h2>
+
+    <div class="heart">❤️</div>
+
+    <p>
+        From the moment you came into my life, everything became brighter.
+        Your smile is my favorite view, and your happiness is my biggest wish.
+        I’m grateful for every moment with you.
+        You are my today, my tomorrow, and my forever.
+    </p>
+
+    <button onclick="showMessage()">Click for a Surprise 💌</button>
+
+    <p id="surprise" style="margin-top:20px; font-weight:bold;"></p>
+
+    <footer>
+        Made with Love by your boy DC💕
+    </footer>
+
+</div>
+
+<script>
+    function showMessage() {
+        document.getElementById("surprise").innerHTML =
+            "I Love You So Much, Vihanaa ❤️ Forever 💍";
+    }
+</script>
+
+</body>
+</html>
